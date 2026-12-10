@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<resources>
+    <color name="background">#000000</color>
+    <color name="surface">#1C1C1E</color>
+    <color name="text">#FFFFFF</color>
+    <color name="secondary_text">#AEAEB2</color>
+    <color name="accent">#0A84FF</color>
+    <color name="disabled_fill">#38383A</color>
+</resources>

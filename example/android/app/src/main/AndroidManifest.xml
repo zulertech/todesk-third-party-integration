@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="youqu.android.todesk"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="todesk"/>
+        </intent>
+    </queries>
+    <application android:label="ToDesk 接入 Demo" android:theme="@style/AppTheme" android:allowBackup="false" android:dataExtractionRules="@xml/data_extraction_rules" android:icon="@drawable/ic_demo" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="todeskdemolocal"/>
+                <data android:host="bindresult"/>
+                <data android:host="controlresult"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

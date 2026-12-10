@@ -1,0 +1,7 @@
+This repository includes the Gradle Wrapper (gradlew, gradlew.bat and
+gradle/wrapper/gradle-wrapper.jar) in example/android.
+Gradle is distributed under the Apache License, Version 2.0.
+A copy of this license is included in licenses/Apache-2.0.txt.
+The wrapper scripts retain their original copyright and license notices.
+https://github.com/gradle/gradle
+https://www.apache.org/licenses/LICENSE-2.0
