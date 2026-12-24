@@ -1,4 +1,4 @@
-# ToDesk 外部开放协议
+# 第三方应用接入ToDesk
 
 让你的 App 一键打开 ToDesk，帮助用户选择电脑并发起全屏或小窗远控。提供 [Android](example/android/README.md)、[iOS](example/ios) 接入示例，以及完整参数和结果码说明，无需集成远控 SDK。
 
